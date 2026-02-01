@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ayati — My Valentine 💞</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #ffe6f2;
+            overflow-x: hidden;
+            color: #333;
+            text-align: center;
+        }
+
+        .container {
+            position: relative;
+            z-index: 2;
+            padding: 60px 25px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: #b30059;
+            margin-bottom: 10px;
+        }
+
+        .message {
+            font-size: 1.4rem;
+            line-height: 1.8;
+            margin: 20px 0 30px;
+        }
+
+        .btn {
+            padding: 15px 40px;
+            font-size: 1.3rem;
+            border: none;
+            border-radius: 50px;
+            background: #e60073;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s ease-out;
+        }
+        .btn:hover {
+            transform: scale(1.05);
+            background: #b30059;
+        }
+
+        #musicSection,
+        #valentineAsk,
+        #gifCelebrate {
+            display: none;
+            margin-top: 30px;
+        }
+
+        input {
+            padding: 10px;
+            font-size: 1rem;
+            border: 2px solid #e60073;
+            border-radius: 8px;
+            outline: none;
+            width: 200px;
+            margin-top: 15px;
+        }
+
+        /* Hearts Background */
+        #hearts {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .heart {
+            position: absolute;
+            font-size: 24px;
+            color: #ff69b4;
+            animation: floatUp 6s infinite ease-in;
+            opacity: 0.8;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(100vh) scale(1); opacity: 0.7; }
+            50% { opacity: 1; }
+            100% { transform: translateY(-50vh) scale(1.3); opacity: 0; }
+        }
+
+        #noBtn {
+            position: relative;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <!-- Hearts Animation -->
+    <div id="hearts"></div>
+
+    <div class="container">
+        <h1>Ayati… My Forever Valentine 💞</h1>
+
+        <div class="message">
+            You transform the ordinary into something magical,  
+            and with just your presence, every moment becomes precious.  
+            Your laughter lights up my world, and your kindness inspires me  
+            to be better with every passing day.  
+            I cherish the warmth of your smile, the comfort of your heart,  
+            and the love that makes all my dreams feel possible. 💖
+        </div>
+
+        <!-- Play Song -->
+        <button class="btn" onclick="startMusic()">Play Our Song 🎵</button>
+
+        <div id="musicSection">
+            <iframe
+                width="100%" height="360"
+                src="https://www.youtube.com/embed/OqBuXQLR4Y8?autoplay=1&controls=1&rel=0"
+                title="Our Song"
+                frameborder="0"
+                allow="autoplay; encrypted-media; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+
+            <div class="message">
+                This song carries my heart to you — listen and feel every beat as mine. 💗
+            </div>
+
+            <div class="message">
+                Enter the special code to reveal something even more personal:
+            </div>
+
+            <input id="codeInput" type="text" placeholder="Enter Code" />
+            <button class="btn" onclick="checkCode()">Reveal 💌</button>
+        </div>
+
+        <div id="secretLetter" class="message" style="display:none;">
+            💌 <strong>My Dearest Ayati,</strong><br><br>
+            Aya 3arf rasi kn3sbk o kn9l9k Ana knbghik bzf o bghit ngolk sm7iliya 3la ay 7aja drtha 3sbatk wla khsrat lik nhar Ana knbghik o kat3jbini bzf kt3jbini kifach kadwi kifach katgoli smiti kifach kad7ki kifach kat3amlimi kifach kat3awdi liya 3la ay 7aja ki3jbni l7al fach katchdini liya khatri o katsm3ini chkangol o kadiri liya khatri b7al chi dri sghir kn7s brasi fr7an m3ak bzf o bghit nkml m3ak 7yati kolha n9dr ndir ay 7aja bach nchofk fr7ana o nchofk mrta7a 7daya o m3aya ndmt 7it mchit 3lik kan kis7bni adoz dghya i maghadich n7so ms mn mnhar lwl o Ana fmghrib mkn7sch brasi mzn 7ta tanafos mkn7sch brasi kntfns mzn u are my oxygen mn9drch n3ich bla bik o mn9drch nchof ghirk n9dr n7arb l3alam ila kan dedk n9dr n9tl 3la wdk o nmot n9dr n3tik 9lbi bach nchofk kad7ki n9dr nd7i b ay 7aja fhad dnya bach nchofk fr7ana b7al chi bebe sghir kn7s bik katbghini o hadchi li knt kn9lb 3lih mn nhar tzadit Nti hiya li mktb 3liya rbi ay 7aja trat f7yati kant kadini lik o Ana 3ajbni hadchi laykhlina lb3diyatna o bghit nswlk wa7d so2al Wach katbghini ktr mn lbar7?
+
+        </div>
+
+        <!-- Valentine Ask -->
+        <div id="valentineAsk">
+            <div class="message">Would you be my Valentine?</div>
+            <button class="btn" onclick="showCelebrate()">YES 💖</button>
+            <button id="noBtn" class="btn">NO 🙃</button>
+        </div>
+
+        <!-- GIF Celebration -->
+        <div id="gifCelebrate">
+            <div class="message">I’m so happy! 💝</div>
+            <!-- Zootopia couple cute moment GIF (Nick & Judy) -->
+          <img 
+    src="https://media1.tenor.com/m/LN1C3zJXLwkAAAAC/zootopia.gif" 
+    alt="Zootopia Nick & Judy Cute Moment" 
+    style="max-width:100%; height:auto; margin-top:20px;">
+
+            <div class="message">
+                btw This reminds me us hhh 💕
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Hearts background
+        for (let i = 0; i < 40; i++) {
+            let heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.innerText = "❤️";
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.animationDuration = (3 + Math.random() * 4) + "s";
+            heart.style.fontSize = (16 + Math.random() * 20) + "px";
+            document.getElementById("hearts").appendChild(heart);
+        }
+
+        function startMusic() {
+            document.querySelector(".btn").style.display = "none";
+            document.getElementById("musicSection").style.display = "block";
+        }
+
+        function checkCode() {
+            const code = document.getElementById("codeInput").value.trim();
+            if (code === "10/09/2025") {
+                document.getElementById("secretLetter").style.display = "block";
+                document.getElementById("valentineAsk").style.display = "block";
+            } else {
+                alert("Incorrect code… try again 💕");
+            }
+        }
+
+        // Moving NO button
+        const noBtn = document.getElementById("noBtn");
+        noBtn.addEventListener("mouseover", () => {
+            const x = Math.random() * (window.innerWidth - 120);
+            const y = Math.random() * (window.innerHeight - 50);
+            noBtn.style.position = "absolute";
+            noBtn.style.left = x + "px";
+            noBtn.style.top = y + "px";
+        });
+
+        function showCelebrate() {
+            document.getElementById("valentineAsk").style.display = "none";
+            document.getElementById("gifCelebrate").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
